@@ -1,33 +1,33 @@
 ### Juan Pablo Guzmán
 
-Builder en [**Nodolab**](https://nodolab.ai) — automatización con IA, integraciones y bots conversacionales para PyMEs en LATAM.
+Builder at [**Nodolab**](https://nodolab.ai) — AI automation, integrations, and conversational bots for SMBs in LATAM.
 
 ```
-📍  Colima, México
+📍  Colima, Mexico
 🔗  nodolab.ai
-💬  ES · EN
+💬  EN · ES
 ```
 
 ---
 
-#### En qué trabajo
+#### What I work on
 
-- **E-commerce & POS** — pipelines de sincronización entre puntos de venta y BigCommerce/Shopify
-- **Bots conversacionales** — WhatsApp (Evolution API), Telegram, web chat — apoyados en LLMs
-- **Infra liviana** — Cloudflare Workers, KV/D1/R2, n8n, sistemas autónomos en VPS
-- **Tooling personal** — automatizo todo lo que toco más de dos veces
+- **E-commerce & POS** — sync pipelines between point-of-sale systems and BigCommerce/Shopify
+- **Conversational bots** — WhatsApp (Evolution API), Telegram, web chat — powered by LLMs
+- **Lightweight infra** — Cloudflare Workers, KV/D1/R2, n8n, self-hosted services on VPS
+- **Personal tooling** — anything I touch more than twice ends up automated
 
-#### Stack que más uso
+#### Stack I lean on
 
 ```
 Backend     TypeScript · Python · Node · C#
 Frontend    Next.js · Astro · vanilla HTML/CSS
 Infra       Cloudflare Workers · Docker · systemd · Tailscale
 Data        PostgreSQL · D1 · KV · BigQuery
-AI / Voz    Claude · Whisper · Piper · OpenWakeWord
+AI / Voice  Claude · Whisper · Piper · OpenWakeWord
 DevEx       Arch (Omarchy/Hyprland) · neovim · tmux
 ```
 
-#### Por qué casi todo es privado
+#### Why most of it is private
 
-La mayoría de mi código vive en repos de clientes o de Nodolab. Si quieres ver cómo trabajo, [escríbeme](https://nodolab.ai).
+Most of my code lives in client or Nodolab repos. If you want to see how I work, [reach out](https://nodolab.ai).
