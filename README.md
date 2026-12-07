@@ -1,10 +1,10 @@
 ### Juan Pablo Guzmán
 
-Builder at [**Nodolab**](https://nodolab.ai) — AI automation, integrations, and conversational bots for SMBs in LATAM.
+Builder at [**Nodolab**](https://nodolab.ai) — AI automation, integrations, and conversational bots for SMBs in LATAM. I write about product, solutions engineering, and applied AI at [**jp.guz.mx**](https://jp.guz.mx); my [resume](https://jp.guz.mx/resume/) lives there too.
 
 ```
 📍  Colima, Mexico
-🔗  nodolab.ai
+🔗  nodolab.ai · jp.guz.mx
 💬  EN · ES
 ```
 
